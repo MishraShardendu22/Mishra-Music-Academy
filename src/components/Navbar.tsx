@@ -24,13 +24,13 @@ function Navbar({ className }: { className?: string }) {
           </MenuItem>
           <MenuItem setActive={setActive} active={active} item="📬 Contact The Creator !!">
             <div className="flex flex-col space-y-4 text-sm"><hr/>         
-              <HoveredLink href="https://www.linkedin.com/in/shardendumishra22/">🔗 LinkedIn</HoveredLink><hr/>
+              <HoveredLink href="https://www.linkedin.com/in/mishrashardendu22/">🔗 LinkedIn</HoveredLink><hr/>
               <HoveredLink href="https://gravatar.com/shardendumishra22">👤 Gravatar</HoveredLink><hr/>
             </div>
           </MenuItem>
           <MenuItem setActive={setActive} active={active} item="🌟 Creator's Accounts !!">
             <div className="flex flex-col space-y-4 text-sm"><hr/>
-              <HoveredLink href="https://leetcode.com/u/ShardenduMishra22/">💻 LeetCode</HoveredLink><hr/>
+              <HoveredLink href="https://leetcode.com/u/MishraShardendu22/">💻 LeetCode</HoveredLink><hr/>
               <HoveredLink href="https://github.com/MishraShardendu22">📁 GitHub Projects</HoveredLink><hr/>
               <HoveredLink href="https://github.com/ShardenduMishra22">🔧 GitHub Main Account</HoveredLink><hr/>
               <HoveredLink href="https://codeforces.com/profile/ShardenduMishra_22">🏅 Codeforces</HoveredLink><hr/>
